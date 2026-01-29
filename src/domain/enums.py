@@ -1,0 +1,10 @@
+from enum import Enum
+
+class CaseStatus(str, Enum):
+    CREATED = "CREATED"
+    EXTRACTED = "EXTRACTED" 
+    VALIDATED = "VALIDATED"
+    READY_TO_SUBMIT = "READY_TO_SUBMIT" 
+    SUBMITTED = "SUBMITTED"
+    REJECTED = "REJECTED"
+    NEEDS_FIX = "NEEDS_FIX"
